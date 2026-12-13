@@ -13,3 +13,9 @@ Backend 1: объект записи и рабочее время. Backend 2: к
 Проверки: `python -m pytest tests/test_backend.py`, `node --test tests/dates.test.mjs tests/api.test.mjs`.
 
 Источник задания: https://github.com/tensor-school/learn-web-dev, commit 77573f078e57dcb5dd4ab92fcc1e6a2bd09d2b89.
+
+## Прототип
+
+[Открыть ФОРМУ в Figma Present](https://www.figma.com/proto/e7shXB4BwWnuUT8h9pnfAh/ФОРМА-—-запись-в-студию?node-id=1-144&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A144). Доступ: просмотр по ссылке.
+
+11 экранов: основной путь записи, ошибка телефона, отсутствие времени, загрузка, отмена и успешная запись. Figma показывает подготовленные состояния; в макете задан основной пример записи.
